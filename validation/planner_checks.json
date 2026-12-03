@@ -1,0 +1,135 @@
+{
+ "V1": {
+  "min_unit_cost_no_turn_seed42": 1.2573,
+  "min_unit_cost_no_turn_over_seeds_0_99": [
+   0.094,
+   1.2573
+  ],
+  "seeds_with_min_unit_cost_below_1": 95,
+  "negative_cell_costs_all_seeds": 0,
+  "first_move_turn_penalty_east_from_heading_0": 4.5,
+  "admissibility_seed42": {
+   "states_checked": 7192,
+   "states_where_h_exceeds_true_cost_to_go": 0,
+   "max_overestimate": 0.0
+  }
+ },
+ "V2": {
+  "min_unit_cost_no_turn_over_seeds_0_99": [
+   0.5,
+   0.5
+  ],
+  "wind_range": [
+   -0.5,
+   0.4666666666666667
+  ],
+  "turbulence_peak_cell": [
+   10,
+   10
+  ],
+  "negative_cell_costs_all_seeds": 0,
+  "first_move_turn_penalty_east_from_heading_0": 13.5,
+  "admissibility_seed42": {
+   "states_checked": 7192,
+   "states_where_h_exceeds_true_cost_to_go": 0,
+   "max_overestimate": 0.0
+  }
+ },
+ "V3": {
+  "admissibility": {
+   "cells_checked": 99,
+   "cells_where_h_exceeds_true_cost_to_go": 0,
+   "max_overestimate": 0.0
+  },
+  "penalty_uses_cell": "current cell (i, j), not the cell being entered",
+  "headwind_term_at_(0,0)_moving_east_(0,+1)": 0.15,
+  "headwind_term_at_(0,0)_moving_down_rows_(+1,0)": 1.5,
+  "u_at_(0,0)": -5.0,
+  "v_at_(0,0)": -0.5,
+  "whatif_ERA5_axes_optimum_cost": 24.5756,
+  "whatif_ERA5_axes_optimal_path": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ],
+   [
+    6,
+    0
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    8,
+    1
+   ],
+   [
+    9,
+    2
+   ],
+   [
+    9,
+    3
+   ],
+   [
+    9,
+    4
+   ],
+   [
+    9,
+    5
+   ],
+   [
+    9,
+    6
+   ],
+   [
+    9,
+    7
+   ],
+   [
+    9,
+    8
+   ],
+   [
+    9,
+    9
+   ]
+  ],
+  "whatif_ERA5_axes_negative_edges": 11
+ },
+ "admissibility_sweep_seeds_0_99": {
+  "V1": {
+   "seeds": 100,
+   "seeds_with_any_overestimating_state": 0,
+   "max_overestimate": 0.0
+  },
+  "V2": {
+   "seeds": 100,
+   "seeds_with_any_overestimating_state": 37,
+   "max_overestimate": 1.6662
+  },
+  "wall_s": 20.5
+ }
+}
